@@ -1,0 +1,1 @@
+# custom-guitar-builder-registry
